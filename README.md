@@ -10,6 +10,7 @@ Free Windows app. No account, API key or credits.
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-C8161D)
 ![Python](https://img.shields.io/badge/python-3.8%2B-C8161D)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-C8161D)
+[![License: MIT](https://img.shields.io/badge/license-MIT-C8161D)](LICENSE)
 
 ### [Download the Windows installer](https://github.com/afzalwasfi/email-verifier-ultimator/releases/latest/download/EmailVerifierUltimatorSetup.exe)
 
@@ -113,6 +114,6 @@ To run the app without building it, use `python email_verifier_gui.py`. To run t
 | `make_icon.py` | Draws the icon |
 | `test_*.py` | Tests |
 
-## Credits
+## Credits and license
 
-Made by **Afzal** ([@afzalwasfi](https://github.com/afzalwasfi)).
+Made by **Afzal** ([@afzalwasfi](https://github.com/afzalwasfi)). Released under the [MIT License](LICENSE).
