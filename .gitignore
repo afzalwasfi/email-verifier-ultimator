@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+dist_installer/
+test_screens/
+assets/icon_preview.png
+*.spec
+
+# Contact lists and results should never be committed
+*.csv
